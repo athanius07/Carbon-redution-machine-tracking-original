@@ -69,8 +69,8 @@ Hybrid,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/group
 ,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/n/game-of-cranes-liebherr-crowns-the-world’s-best-mobile-crane-operator-210304-3782185,2026-02-15,20.0,,,"{""tonnage_raw"": ""20 tonnes""}"
 ,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/group/about-liebherr/liebherr-worldwide/liebherr-worldwide-3877672,2026-02-15,,,,{}
 ,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/cross-entry-point/en-us-us/corp_imprint,2026-02-15,,,,{}
-Hybrid,Liebherr,Germany,,,,,Excavator,,,,https://www.liebherr.com/en-us/n/hands-on-the-future-at-conexpo-2026-liebherr-previews-expanded-portfolio-and-digital-solutions-221248-3782185,2026-02-15,33.0,,,"{""tonnage_raw"": ""33 tonnes""}"
-Hybrid,Liebherr,Germany,,850.0,,1.314,Excavator,,,,https://www.liebherr.com/en-us/group/news/news-and-press-releases/news-and-press-releases-3782184,2026-02-15,20.0,,,"{""tonnage_raw"": ""20 tonnes"", ""bucket_raw"": ""1,314 litres"", ""engine_power_raw"": ""850 kW""}"
+Hybrid,Liebherr,Germany,,,,0.033,Excavator,,,,https://www.liebherr.com/en-us/n/hands-on-the-future-at-conexpo-2026-liebherr-previews-expanded-portfolio-and-digital-solutions-221248-3782185,2026-02-15,33.0,,,"{""tonnage_raw"": ""33 tonnes"", ""bucket_raw"": ""33 L""}"
+Hybrid,Liebherr,Germany,,850.0,,0.033,Excavator,,,,https://www.liebherr.com/en-us/group/news/news-and-press-releases/news-and-press-releases-3782184,2026-02-15,20.0,,,"{""tonnage_raw"": ""20 tonnes"", ""bucket_raw"": ""33 L"", ""engine_power_raw"": ""850 kW""}"
 ,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/group/about-liebherr/services/sales-and-service-partners/sales-and-service-3781939,2026-02-15,,,,{}
 Hybrid,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/tower-cranes/tower-cranes-4356108,2026-02-15,100.0,,,"{""tonnage_raw"": ""100 tons""}"
 Hybrid,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/maritime-cranes/liebherr-maritime-4433440,2026-02-15,1600.0,,,"{""tonnage_raw"": ""1,600 tonnes""}"
@@ -87,20 +87,20 @@ Hybrid,Liebherr,Germany,,,,,Excavator,,,,https://www.liebherr.com/en-us/material
 ,Liebherr,Germany,,,,,Excavator,,,,https://www.liebherr.com/en-us/careers/students-4294676,2026-02-15,,,,{}
 ,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/cross-entry-point/en-us-us/corp_privacy,2026-02-15,,,,{}
 Hybrid,Liebherr,Germany,,,,,Excavator,,,,https://www.liebherr.com/en-us/material-handling/overview-4672316,2026-02-15,,,,{}
-,Liebherr,Germany,,,,1.314,Wheel loader,,,,https://www.liebherr.com/en-us/n/clever-load-planning-with-easycargo-220736-3782185,2026-02-15,1000.0,,,"{""tonnage_raw"": ""1,000 tonnes"", ""bucket_raw"": ""1,314 litres""}"
+,Liebherr,Germany,,,,0.033,Wheel loader,,,,https://www.liebherr.com/en-us/n/clever-load-planning-with-easycargo-220736-3782185,2026-02-15,1000.0,,,"{""tonnage_raw"": ""1,000 tonnes"", ""bucket_raw"": ""33 L""}"
 ,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/careers/we-as-an-employer-4294694,2026-02-15,,,,{}
 ,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/cross-entry-point/en-us-us/corp_contact,2026-02-15,,,,{}
 Battery,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/group/products/solutions/solutions-3782015,2026-02-15,,,,{}
 ,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/group/products/hotels/hotels-3782028,2026-02-15,,,,{}
 ,Liebherr,Germany,,,,1.314,Excavator,,,,https://www.liebherr.com/en-us/group/start-page-3782471,2026-02-15,,,,"{""bucket_raw"": ""1,314 litres""}"
-,Liebherr,Germany,,850.0,,1.314,Wheel loader,,,,https://www.liebherr.com/en/usa/latest-news/latest-news.html,2026-02-15,20.0,,,"{""tonnage_raw"": ""20 tonnes"", ""bucket_raw"": ""1,314 litres"", ""engine_power_raw"": ""850 kW""}"
+,Liebherr,Germany,,850.0,,0.033,Wheel loader,,,,https://www.liebherr.com/en/usa/latest-news/latest-news.html,2026-02-15,20.0,,,"{""tonnage_raw"": ""20 tonnes"", ""bucket_raw"": ""33 L"", ""engine_power_raw"": ""850 kW""}"
 Hybrid,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/group/products/solutions/wind-energy/wind-energy-3782026,2026-02-15,,,,{}
 ,Liebherr,Germany,,850.0,,,Bulldozer,,,,https://www.liebherr.com/en/usa/latest-news/latest-news.html,2026-02-15,20.0,,,"{""tonnage_raw"": ""20 tonnes"", ""engine_power_raw"": ""850 kW""}"
 ,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/group/disclaimer/contact-3781985,2026-02-15,,,,{}
 ,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/group/about-liebherr/liebherr-worldwide/liebherr-worldwide-3877672,2026-02-15,,,,{}
 ,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/cross-entry-point/en-us-us/corp_imprint,2026-02-15,,,,{}
 ,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/group/about-liebherr/services/sales-and-service-partners/sales-and-service-3781939,2026-02-15,,,,{}
-Hybrid,Liebherr,Germany,,850.0,,1.314,Excavator,,,,https://www.liebherr.com/en-us/group/news/news-and-press-releases/news-and-press-releases-3782184,2026-02-15,20.0,,,"{""tonnage_raw"": ""20 tonnes"", ""bucket_raw"": ""1,314 litres"", ""engine_power_raw"": ""850 kW""}"
+Hybrid,Liebherr,Germany,,850.0,,0.033,Excavator,,,,https://www.liebherr.com/en-us/group/news/news-and-press-releases/news-and-press-releases-3782184,2026-02-15,20.0,,,"{""tonnage_raw"": ""20 tonnes"", ""bucket_raw"": ""33 L"", ""engine_power_raw"": ""850 kW""}"
 Hybrid,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/tower-cranes/tower-cranes-4356108,2026-02-15,100.0,,,"{""tonnage_raw"": ""100 tons""}"
 Hybrid,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/maritime-cranes/liebherr-maritime-4433440,2026-02-15,1600.0,,,"{""tonnage_raw"": ""1,600 tonnes""}"
 ,Liebherr,Germany,,,,1.314,Wheel loader,,,,https://www.liebherr.com/en-us/n/global-cooperation-liebherr-and-yuchai-power-join-forces-221760-3782185,2026-02-15,,,,"{""bucket_raw"": ""1,314 litres""}"
@@ -646,7 +646,7 @@ Hybrid,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/n/wha
 Battery,Liebherr,Germany,,,,,Excavator,,,,https://www.liebherr.com/en-us/group/news/press-contact/press-contact-3782441#contact_company,2026-02-15,,,,{}
 Hybrid,Liebherr,Germany,,,,,Excavator,,,,https://www.liebherr.com/en-us/group/news/social-media/social-media-3782439,2026-02-15,,,,{}
 ,Liebherr,Germany,,,,,Excavator,,,,https://www.liebherr.com/en-us/group/about-liebherr/history/1949-1960-3781815,2026-02-15,,,,{}
-,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/n/liebherr-cranes-enhance-material-handling-efficiency-at-viastein-in-hungary-221696-3782185,2026-02-15,20.0,,,"{""tonnage_raw"": ""20 tonnes""}"
+,Liebherr,Germany,,,,0.033,Wheel loader,,,,https://www.liebherr.com/en-us/n/liebherr-cranes-enhance-material-handling-efficiency-at-viastein-in-hungary-221696-3782185,2026-02-15,20.0,,,"{""tonnage_raw"": ""20 tonnes"", ""bucket_raw"": ""33 L""}"
 ,John Deere,USA,,,,,Excavator,,,,https://www.deere.com/en/privacy-and-data/,2026-02-15,,,,{}
 ,John Deere,USA,,,,,Excavator,,,,https://www.deere.com/en/parts-and-service/warranty-and-protection-plans/warranties/,2026-02-15,,,,{}
 Battery,John Deere,USA,,,,,Excavator,,,,https://www.deere.com/en/parts-and-service/parts/,2026-02-15,,,,{}
@@ -814,7 +814,7 @@ Hybrid,Develon,South Korea,,,,,Excavator,,,,https://eu.develon-ce.com/en/transpa
 ,Develon,South Korea,,,,,Excavator,,,,https://eu.develon-ce.com/en/industries/waste-and-recycling,2026-02-15,,,,{}
 ,Develon,South Korea,,6.0,,,Excavator,,,,https://eu.develon-ce.com/en/machines/dl06v,2026-02-15,,,,"{""engine_power_raw"": ""6 kW""}"
 ,Develon,South Korea,,52.945,,0.08,Excavator,,,,https://eu.develon-ce.com/en/machines/dl80tl-7,2026-02-15,0.005,,,"{""engine_power_raw"": ""71 hp"", ""tonnage_raw"": ""5.200 kg"", ""bucket_raw"": ""80 l""}"
-Battery,Develon,South Korea,,,,,Excavator,,,,https://eu.develon-ce.com/en/news?page=32,2026-02-15,40.0,,,"{""tonnage_raw"": ""40 tonne""}"
+Battery,Develon,South Korea,,,,,Excavator,,,,https://eu.develon-ce.com/en/news?page=32,2026-02-15,36.0,,,"{""tonnage_raw"": ""36 tonne""}"
 ,HD Hyundai CE,South Korea,,283.366,,0.36,Excavator,,,,https://www.hyundai-ce.com/en/products/AD/list,2026-02-15,30.0,,,"{""engine_power_raw"": ""380 hp"", ""tonnage_raw"": ""30 ton"", ""bucket_raw"": ""360 L""}"
 ,HD Hyundai CE,South Korea,,,,0.36,Excavator,,,,https://www.hyundai-ce.com/en/products/view?productsSeq=380,2026-02-15,,,,"{""bucket_raw"": ""360 L""}"
 ,HD Hyundai CE,South Korea,,,,0.36,Excavator,,,,https://www.hyundai-ce.com/en/total-search/list?q=STAGE V,2026-02-15,,,,"{""bucket_raw"": ""360 L""}"
