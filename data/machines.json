@@ -9639,13 +9639,13 @@
     "link_date": "",
     "last_seen_utc": "2026-02-13T01:05:47Z",
     "engine_kw": null,
-    "bucket_m3": 0.002,
+    "bucket_m3": 900.0,
     "tonnage_t": 610.0,
     "blade_w_m": null,
     "blade_h_m": null,
     "blade": null,
     "date": "2026-02-15",
-    "raw_specs": "{\"tonnage_raw\": \"610 T\", \"bucket_raw\": \"2 L\"}"
+    "raw_specs": "{\"tonnage_raw\": \"610 T\", \"bucket_raw\": \"900 M3\"}"
   },
   {
     "power": "",
@@ -9783,13 +9783,13 @@
     "link_date": "",
     "last_seen_utc": "2026-02-13T01:06:30Z",
     "engine_kw": null,
-    "bucket_m3": 0.002,
+    "bucket_m3": 900.0,
     "tonnage_t": 610.0,
     "blade_w_m": null,
     "blade_h_m": null,
     "blade": null,
     "date": "2026-02-15",
-    "raw_specs": "{\"tonnage_raw\": \"610 T\", \"bucket_raw\": \"2 L\"}"
+    "raw_specs": "{\"tonnage_raw\": \"610 T\", \"bucket_raw\": \"900 M3\"}"
   },
   {
     "power": "",
@@ -19240,12 +19240,12 @@
     "last_seen_utc": "2026-02-13T01:04:07Z",
     "engine_kw": 104.398,
     "bucket_m3": null,
-    "tonnage_t": 37.0,
+    "tonnage_t": 4.0,
     "blade_w_m": null,
     "blade_h_m": null,
     "blade": null,
     "date": "2026-02-15",
-    "raw_specs": "{\"tonnage_raw\": \"37 tonne\", \"engine_power_raw\": \"140 HP\"}"
+    "raw_specs": "{\"tonnage_raw\": \"4 tonne\", \"engine_power_raw\": \"140 HP\"}"
   },
   {
     "power": "",
@@ -19576,12 +19576,12 @@
     "last_seen_utc": "2026-02-10T06:44:07Z",
     "engine_kw": null,
     "bucket_m3": null,
-    "tonnage_t": 36.0,
+    "tonnage_t": 6.0,
     "blade_w_m": null,
     "blade_h_m": null,
     "blade": null,
     "date": "2026-02-15",
-    "raw_specs": "{\"tonnage_raw\": \"36 tonne\"}"
+    "raw_specs": "{\"tonnage_raw\": \"6 tonne\"}"
   },
   {
     "power": "",
