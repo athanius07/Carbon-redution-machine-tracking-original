@@ -69,7 +69,7 @@ Hybrid,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/group
 ,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/n/game-of-cranes-liebherr-crowns-the-world’s-best-mobile-crane-operator-210304-3782185,2026-02-15,20.0,,,"{""tonnage_raw"": ""20 tonnes""}"
 ,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/group/about-liebherr/liebherr-worldwide/liebherr-worldwide-3877672,2026-02-15,,,,{}
 ,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/cross-entry-point/en-us-us/corp_imprint,2026-02-15,,,,{}
-Hybrid,Liebherr,Germany,,,,0.033,Excavator,,,,https://www.liebherr.com/en-us/n/hands-on-the-future-at-conexpo-2026-liebherr-previews-expanded-portfolio-and-digital-solutions-221248-3782185,2026-02-15,33.0,,,"{""tonnage_raw"": ""33 tonnes"", ""bucket_raw"": ""33 L""}"
+Hybrid,Liebherr,Germany,,,,18.097,Excavator,,,,https://www.liebherr.com/en-us/n/hands-on-the-future-at-conexpo-2026-liebherr-previews-expanded-portfolio-and-digital-solutions-221248-3782185,2026-02-15,28.032,,,"{""tonnage_raw"": ""61,800 lb"", ""bucket_raw"": ""23.67 yd³""}"
 Hybrid,Liebherr,Germany,,850.0,,0.033,Excavator,,,,https://www.liebherr.com/en-us/group/news/news-and-press-releases/news-and-press-releases-3782184,2026-02-15,20.0,,,"{""tonnage_raw"": ""20 tonnes"", ""bucket_raw"": ""33 L"", ""engine_power_raw"": ""850 kW""}"
 ,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/group/about-liebherr/services/sales-and-service-partners/sales-and-service-3781939,2026-02-15,,,,{}
 Hybrid,Liebherr,Germany,,,,,Wheel loader,,,,https://www.liebherr.com/en-us/tower-cranes/tower-cranes-4356108,2026-02-15,100.0,,,"{""tonnage_raw"": ""100 tons""}"
@@ -369,7 +369,7 @@ Hydrogen,HD Hyundai CE,South Korea,,,,0.36,Excavator,,,,https://www.hyundai-ce.c
 ,HD Hyundai CE,South Korea,,,,0.36,Excavator,,,,https://www.hyundai-ce.com/en/total-search/list?q=MG MC ,2026-02-15,,,,"{""bucket_raw"": ""360 L""}"
 ,HD Hyundai CE,South Korea,,,,0.36,Excavator,,,,https://www.hyundai-ce.com/en/total-search/list?q=HI MATE,2026-02-15,,,,"{""bucket_raw"": ""360 L""}"
 ,HD Hyundai CE,South Korea,,,,0.36,Excavator,,,,https://www.hyundai-ce.com/en/products/view?productsSeq=571,2026-02-15,,,,"{""bucket_raw"": ""360 L""}"
-Hydrogen,SANY,China,,567.0,,8.0,Excavator,,,,https://www.sanyglobal.com/,2026-02-15,36.0,,,"{""engine_power_raw"": ""567 kW"", ""tonnage_raw"": ""36 T"", ""bucket_raw"": ""8 m³""}"
+Hydrogen,SANY,China,,45.4,,0.28,Excavator,,,,https://www.sanyglobal.com/,2026-02-15,7.5,,,"{""engine_power_raw"": ""45.4 kW"", ""tonnage_raw"": ""7.5 T"", ""bucket_raw"": ""0.28 m³""}"
 Hydrogen,SANY,China,,,,,Excavator,,,,https://www.sanyglobal.com/press_releases/4835/,2026-02-15,,,,{}
 Hydrogen,SANY,China,,,,,Excavator,,,,https://www.sanyglobal.com/cases/list-17/,2026-02-15,,,,{}
 Hydrogen,SANY,China,,333.328,,,Excavator,,,,https://www.sanyglobal.com/product/petroleum_equipment/fracking_unit/,2026-02-15,,,,"{""engine_power_raw"": ""447 hp""}"
